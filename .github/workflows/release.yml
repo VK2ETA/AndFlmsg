@@ -25,7 +25,7 @@ jobs:
     permissions:
       contents: write
     env:
-      ANDROID_BUILD_TOOLS_VERSION: "33.0.0"
+      ANDROID_BUILD_TOOLS_VERSION: "28.0.3"
     steps:
       - name: Check out
         uses: actions/checkout@v7
